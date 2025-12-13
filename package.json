@@ -20,7 +20,7 @@
     "clsx": "^2.1.1",
     "dayjs": "^1.11.18",
     "drizzle-orm": "latest",
-    "next": "^14.2.32",
+    "next": "^14.2.35",
     "next-auth": "^4.24.11",
     "next-cookies": "^1.1.3",
     "postgres": "^3.4.4",
